@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myur Labs — Secure products, engineered to last</title>
+<meta name="description" content="Myur Labs is an independent research and product lab building secure software and hardware — investing in correctness, security and longevity. Home of the Osprio product line.">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151818" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Myur Labs — Secure products, engineered to last">
+<meta property="og:description" content="An independent lab building secure software and hardware, engineered to hold up over years, not quarters.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='24' font-weight='600' text-anchor='middle' fill='%23c07a1e'%3EM%3C/text%3E%3C/svg%3E">
+<!-- set theme before first paint to avoid a flash -->
+<script>
+  (function () {
+    try {
+      var s = localStorage.getItem('myur-theme');
+      var dark = s ? s === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.classList.add('dark');
+    } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css?v=1">
+</head>
+<body>
+  <div style="max-width:1180px;margin:0 auto">
+
+    <!-- nav -->
+    <header style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;border-bottom:1px solid hsl(var(--border));background:hsl(var(--background)/.85);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px)" class="nav-inner">
+      <a href="#top" class="myur-mark myur-link" style="font-size:22px">Myur<span style="color:hsl(var(--muted-foreground));font-weight:400"> Labs</span></a>
+      <nav style="display:flex;align-items:center;gap:30px" class="nav-links">
+        <a href="#products" class="myur-link nav-item" style="font-size:14px;color:hsl(var(--muted-foreground))">Products</a>
+        <a href="#about" class="myur-link nav-item" style="font-size:14px;color:hsl(var(--muted-foreground))">About</a>
+        <a href="#principles" class="myur-link nav-item" style="font-size:14px;color:hsl(var(--muted-foreground))">Principles</a>
+        <a href="#contact" class="myur-link nav-item" style="font-size:14px;color:hsl(var(--muted-foreground))">Contact</a>
+        <button type="button" class="myur-toggle js-theme-toggle" aria-label="Toggle theme" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid hsl(var(--border));background:hsl(var(--bg-raised));color:hsl(var(--foreground));border-radius:8px;cursor:pointer">
+          <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- hero -->
+      <section id="top" class="section" style="padding:150px 48px 128px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:hsl(var(--amber));margin-bottom:28px">Independent research &amp; product lab</div>
+        <h1 class="hero-h1" style="font-size:64px;line-height:1.04;font-weight:700;letter-spacing:-.03em;margin:0;max-width:15ch">We build secure products, engineered to last.</h1>
+        <p style="font-size:19px;line-height:1.6;color:hsl(var(--muted-foreground));max-width:54ch;margin:34px 0 0">Myur Labs is an independent lab building secure software and hardware. We invest in correctness, security and longevity — and ship products built to hold up over years, not quarters.</p>
+        <div style="display:flex;gap:14px;margin-top:48px;flex-wrap:wrap">
+          <a href="#products" class="btn btn-primary">See what we build</a>
+          <a href="#principles" class="btn btn-outline">Our principles</a>
+        </div>
+      </section>
+
+      <!-- products -->
+      <section id="products" class="section" style="padding:120px 48px;border-top:1px solid hsl(var(--border))">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px">
+          <h2 style="font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0">The Osprio line</h2>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:hsl(var(--muted-foreground))">03 shipping</span>
+        </div>
+        <p style="font-size:17px;line-height:1.6;color:hsl(var(--muted-foreground));max-width:62ch;margin:0 0 48px">Osprio is our first product line — a complete toolkit for teams working with physical access control systems. Two hardware platforms beneath one universal software surface.</p>
+        <div class="grid-3" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px">
+          <a href="https://osdp.dev/products/osprio-view/" target="_blank" rel="noopener" class="myur-card" style="border:1px solid hsl(var(--border));border-radius:12px;background:hsl(var(--bg-card));padding:30px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit">
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:21px;font-weight:600">OsprioView</span><span class="badge badge-default">Software</span></div>
+            <div style="font-size:14.5px;line-height:1.55;color:hsl(var(--muted-foreground));flex:1">One secure workspace across desktop and mobile — the surface for the entire product stack.</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:hsl(var(--muted-foreground));border-top:1px solid hsl(var(--border));padding-top:14px">desktop + mobile · 5 platforms</div>
+          </a>
+          <a href="https://osdp.dev/products/osprio-pro/" target="_blank" rel="noopener" class="myur-card" style="border:1px solid hsl(var(--border));border-radius:12px;background:hsl(var(--bg-card));padding:30px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit">
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:21px;font-weight:600">OsprioPro</span><span class="badge badge-secondary">Hardware</span></div>
+            <div style="font-size:14.5px;line-height:1.55;color:hsl(var(--muted-foreground));flex:1">Battery-backed field unit with secure-element provisioning and fully offline operation.</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:hsl(var(--muted-foreground));border-top:1px solid hsl(var(--border));padding-top:14px">field · secure element</div>
+          </a>
+          <a href="https://osdp.dev/products/osprio-mini/" target="_blank" rel="noopener" class="myur-card" style="border:1px solid hsl(var(--border));border-radius:12px;background:hsl(var(--bg-card));padding:30px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit">
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:21px;font-weight:600">OsprioMini</span><span class="badge badge-secondary">Hardware</span></div>
+            <div style="font-size:14.5px;line-height:1.55;color:hsl(var(--muted-foreground));flex:1">Compact host-powered interface for running a single OsprioView workspace over USB-C.</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:hsl(var(--muted-foreground));border-top:1px solid hsl(var(--border));padding-top:14px">USB-C · host-powered</div>
+          </a>
+        </div>
+      </section>
+
+      <!-- about -->
+      <section id="about" class="section split" style="display:grid;grid-template-columns:0.5fr 1.5fr;gap:56px;padding:120px 48px;align-items:start;border-top:1px solid hsl(var(--border))">
+        <h2 style="font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0;color:hsl(var(--muted-foreground))">About</h2>
+        <p style="font-size:26px;line-height:1.5;font-weight:400;letter-spacing:-.01em;margin:0">We're an independent lab. We build secure software and hardware, and we optimize for the long term — durable architectures, rigorous testing, and standards we can stand behind. Our first product line, Osprio, is shipping today, with more in development.</p>
+      </section>
+
+      <!-- expertise -->
+      <section id="expertise" class="section split" style="display:grid;grid-template-columns:0.5fr 1.5fr;gap:56px;padding:120px 48px;align-items:start;border-top:1px solid hsl(var(--border))">
+        <h2 style="font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0;color:hsl(var(--muted-foreground))">Expertise</h2>
+        <div>
+          <p style="font-size:26px;line-height:1.5;font-weight:400;letter-spacing:-.01em;margin:0">Software and hardware, co-designed. That's our core competency — and the reason our products hold together end to end.</p>
+          <p style="font-size:16px;line-height:1.6;color:hsl(var(--muted-foreground));margin:22px 0 0;max-width:60ch">We bring deep backgrounds across hardware engineering, computer science, security, the Linux kernel, and virtualization.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground));border:1px solid hsl(var(--border));border-radius:999px;padding:7px 14px">Hardware engineering</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground));border:1px solid hsl(var(--border));border-radius:999px;padding:7px 14px">Computer science</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground));border:1px solid hsl(var(--border));border-radius:999px;padding:7px 14px">Security</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground));border:1px solid hsl(var(--border));border-radius:999px;padding:7px 14px">Linux kernel</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground));border:1px solid hsl(var(--border));border-radius:999px;padding:7px 14px">Virtualization</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- principles -->
+      <section id="principles" class="section" style="padding:120px 48px;border-top:1px solid hsl(var(--border))">
+        <h2 style="font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0 0 40px">Principles</h2>
+        <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:hsl(var(--border));border:1px solid hsl(var(--border))">
+          <div style="background:hsl(var(--background));padding:32px"><div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:hsl(var(--amber));margin-bottom:14px">01</div><div style="font-size:18px;font-weight:600;margin-bottom:9px">Built to last</div><div style="font-size:14.5px;line-height:1.6;color:hsl(var(--muted-foreground))">We optimize for the long term — durable architectures we maintain for years, not quarters.</div></div>
+          <div style="background:hsl(var(--background));padding:32px"><div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:hsl(var(--amber));margin-bottom:14px">02</div><div style="font-size:18px;font-weight:600;margin-bottom:9px">Secure by default</div><div style="font-size:14.5px;line-height:1.6;color:hsl(var(--muted-foreground))">Security is the foundation we start from — never a feature bolted on later.</div></div>
+          <div style="background:hsl(var(--background));padding:32px"><div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:hsl(var(--amber));margin-bottom:14px">03</div><div style="font-size:18px;font-weight:600;margin-bottom:9px">Correctness first</div><div style="font-size:14.5px;line-height:1.6;color:hsl(var(--muted-foreground))">We ship what we can prove. Rigorous testing before anything reaches a customer.</div></div>
+          <div style="background:hsl(var(--background));padding:32px"><div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:hsl(var(--amber));margin-bottom:14px">04</div><div style="font-size:18px;font-weight:600;margin-bottom:9px">Open standards</div><div style="font-size:14.5px;line-height:1.6;color:hsl(var(--muted-foreground))">We build on open standards and open formats. No lock-in, ever.</div></div>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section id="contact" class="section" style="padding:150px 48px;border-top:1px solid hsl(var(--border));text-align:center">
+        <h2 class="contact-h2" style="font-size:52px;font-weight:700;letter-spacing:-.025em;margin:0">Let's talk.</h2>
+        <p style="font-size:17px;color:hsl(var(--muted-foreground));max-width:46ch;margin:22px auto 40px">Evaluating our products, or curious what we're building next? We answer every message.</p>
+        <a href="mailto:info@myurlabs.com" class="btn btn-primary">info@myurlabs.com</a>
+      </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer style="display:flex;justify-content:space-between;align-items:center;padding:32px 48px;border-top:1px solid hsl(var(--border));flex-wrap:wrap;gap:12px" class="footer-inner">
+      <div style="display:flex;align-items:center;gap:22px">
+        <span style="font-size:13px;color:hsl(var(--muted-foreground))">© 2026 Myur Labs</span>
+        <a href="/impressum/" class="myur-link" style="font-size:13px;color:hsl(var(--muted-foreground))">Impressum</a>
+      </div>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:hsl(var(--muted-foreground))">secure by default · built to last</span>
+    </footer>
+
+  </div>
+  <script src="/assets/theme.js?v=1"></script>
+</body>
+</html>
