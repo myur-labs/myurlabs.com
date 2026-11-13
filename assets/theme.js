@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Myur Labs UG (haftungsbeschränkt)
+ *
+ * SPDX-License-Identifier: LicenseRef-MyurLabs-Proprietary
+ */
+
 // Theme toggle for Myur Labs. The pre-paint init in <head> sets the initial
 // class from localStorage / system preference; this wires up the toggle button.
 (function () {
