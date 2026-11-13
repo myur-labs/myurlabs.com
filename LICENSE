@@ -1,0 +1,16 @@
+myurlabs.com
+Copyright (c) 2026 Myur Labs UG (haftungsbeschränkt). All rights reserved.
+
+This software is proprietary to Myur Labs UG (haftungsbeschränkt). It is
+licensed, not sold, and may be used only under the terms of a licence
+agreement with Myur Labs UG (haftungsbeschränkt). No other rights, express
+or implied, are granted. Any use, copying, modification or distribution not
+permitted by that agreement is prohibited. That this source is publicly
+visible grants no licence to it.
+
+Source files carry the identifier
+SPDX-License-Identifier: LicenseRef-MyurLabs-Proprietary, which refers to
+this notice.
+
+Third-party components, including the IBM Plex and JetBrains Mono web fonts
+this site loads from Google Fonts, are covered by their own licences.
